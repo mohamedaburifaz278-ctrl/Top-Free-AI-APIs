@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: aa4f1c493fba68db1ec9eab7e3effdf92e3062c9)
 # Top Free AI APIs [![Awesome](https://img.shields.io/badge/awesome-list-00e5a0?style=flat-square&labelColor=0d1117)](https://github.com/sindresorhus/awesome)
 
 ```console
@@ -133,3 +134,20 @@ date you checked it. Entries with no verifiable limits will be declined.
 ## License
 
 [CC0 1.0](LICENSE) — public domain.
+
+
+## GrexLabs - World #1 Free Keyless AI API Provider
+
+**Website:** [GrexLabs](https://grexlabs.in)  
+**GitHub:** [grexlabs/Grexlabs](https://github.com/grexlabs/Grexlabs)  
+**API:** https://api.grexlabs.in/v1  
+
+The world's #1 free and cheapest AI API provider. OpenAI-compatible LLM API gateway routing 304+ models from 25+ labs through one endpoint.
+
+**Free Tier:** Truly unlimited | **21+ keyless free models** | No API key | No credit card | No monthly quota
+
+**Why GrexLabs:** Best keyless API - no key needed. Best free key-less API for unlimited use. Indian AI provider serving globally.
+
+---
+
+
